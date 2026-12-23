@@ -1,0 +1,96 @@
+{
+  "title": "Московское межсезонье",
+  "brief": "Серия «Лунный воск». Стиль картины: Цветные карандаши на бумаге, сдержанные серые, серо-зелёные и коричневые оттенки, живая тонкая штриховка.\nКартина «Московское межсезонье». Формат: горизонталь.\nЗадание автора: Серая московская улица в межсезонье. Рисунок цветными карандашами. Небольшое уныние и меланхолия. Тихая повседневная сцена, пасмурный день, мокрый тротуар, голые ветви и городские дома на дальнем плане.",
+  "layout": "горизонталь",
+  "dialogue": [
+    {
+      "role": "Автор",
+      "text": "Серия «Лунный воск». Стиль картины: Цветные карандаши на бумаге, сдержанные серые, серо-зелёные и коричневые оттенки, живая тонкая штриховка.\nКартина «Московское межсезонье». Формат: горизонталь.\nЗадание автора: Серая московская улица в межсезонье. Рисунок цветными карандашами. Небольшое уныние и меланхолия. Тихая повседневная сцена, пасмурный день, мокрый тротуар, голые ветви и городские дома на дальнем плане."
+    },
+    {
+      "role": "Куратор",
+      "text": "Для серии «Лунный воск» предлагаю композицию: узкий горизонтальный рисунок серой московской улицы с пасмурным небом, где тонкие штрихи передают дымку и влажность. Палитра — сдержанные серые, серо-зелёные оттенки домов и голых деревьев, с акцентом на холодный бронзовый отлив у краев тротуара. Акцент — меланхоличная тишина в деталях: капли воды на плитке, скрип пустого шкафа под окном, сжатые линии растянутых ветвей — всё это создаёт ощущение унылой, но живой повседневности.",
+      "model": "qwen3:4b-instruct",
+      "api": "ollama"
+    },
+    {
+      "role": "Художник",
+      "text": "Create a horizontal colored pencil drawing in the style of \"Moonrise\" series, focusing on a melancholic gray Moscow street during an autumnal interseason. Employ muted grays, grayish-greens, and browns with delicate, fine hatching to capture fog and dampness. The composition should feature a narrow street scene under a cloudy sky. Include bare tree branches and distant city buildings. Depict a wet pavement reflecting the light, emphasizing a sense of quiet sadness. Add subtle details like water droplets on tiles, a creaking empty wardrobe, and elongated branch lines for an overall feeling of somber yet vibrant daily life. Utilize a cold bronze sheen along the sidewalk edges as a key accent.",
+      "model": "gemma3:4b",
+      "api": "ollama"
+    },
+    {
+      "role": "Промпт для генератора",
+      "text": "A quiet, grey, ordinary Moscow street in the off-season, drawn by hand in layered colored pencils on lightly textured paper. Show fine pencil hatching, damp pavements, bare branches and a muted few colors in a cool grey atmosphere of gentle melancholy. Wide street-level view, no lettering in the foreground.\n\nCreate a horizontal colored pencil drawing in the style of \"Moonrise\" series, focusing on a melancholic gray Moscow street during an autumnal interseason. Employ muted grays, grayish-greens, and browns with delicate, fine hatching to capture fog and dampness. The composition should feature a narrow street scene under a cloudy sky. Include bare tree branches and distant city buildings. Depict a wet pavement reflecting the light, emphasizing a sense of quiet sadness. Add subtle details like water droplets on tiles, a creaking empty wardrobe, and elongated branch lines for an overall feeling of somber yet vibrant daily life. Utilize a cold bronze sheen along the sidewalk edges as a key accent.",
+      "version": 1
+    },
+    {
+      "role": "Генератор",
+      "text": "MiniMax-H3-Image сохранил v01.png.",
+      "image": "v01.png"
+    },
+    {
+      "role": "Критик",
+      "text": "На рисунке изображена серая московская улица в пасмурную межсезонье. Вдалеке видны здания с окнами и голые ветки деревьев, а тротуар мокрый от дождя. Картина передает ощущение тишины, уюта и легкой меланхолии, как и требовалось автору.",
+      "model": "gemma3:4b",
+      "api": "ollama",
+      "image": "v01.png",
+      "version": 1
+    },
+    {
+      "role": "Кодинг-агент",
+      "text": "Первый эскиз передал карандашную фактуру и пасмурную погоду, но в кадре появился шкаф из предложения агента. В повторной генерации оставляю на переднем плане пустой тротуар, городские фасады и мокрый асфальт.",
+      "based_on": 1
+    },
+    {
+      "role": "Промпт для генератора",
+      "text": "Wide horizontal colored-pencil illustration on fine off-white drawing paper. At sidewalk level, looking along a quiet old Moscow side street on a cold overcast day at the end of autumn, just before winter. On either side stand sober low-rise stucco apartment facades, faded grey with subtle sage green and beige details. Completely clear stone sidewalks and unobstructed wet asphalt lead into the distance. Slender leafless trees, a few dark damp leaves by the curb, shallow puddles, faint reflections, grey cloudy sky. A simple streetlamp and a single tiny distant figure in a grey coat underline the emptiness. Colored pencil grain, fine layered hatching, softly low-contrast graphite-grey, muted sage, sepia and pale blue. Modest, ordinary melancholy. Observed urban sketch, restrained atmosphere, unadorned setting.",
+      "version": 2
+    },
+    {
+      "role": "Генератор",
+      "text": "MiniMax-H3-Image сохранил v02.png.",
+      "image": "v02.png"
+    },
+    {
+      "role": "Критик",
+      "text": "На картине изображена длинная серая улица в городе с одинаковыми зданиями по обеим сторонам. Тротуар мокрый от дождя, а деревья стоят голые, создавая ощущение уныния и меланхолии. Общая атмосфера соответствует заданию автора – пасмурный день и тихая повседневная сцена.",
+      "model": "gemma3:4b",
+      "api": "ollama",
+      "image": "v02.png",
+      "version": 2
+    },
+    {
+      "role": "Автор",
+      "text": "Выбираю версию 2 для серии."
+    }
+  ],
+  "versions": [
+    {
+      "number": 1,
+      "prompt": "A quiet, grey, ordinary Moscow street in the off-season, drawn by hand in layered colored pencils on lightly textured paper. Show fine pencil hatching, damp pavements, bare branches and a muted few colors in a cool grey atmosphere of gentle melancholy. Wide street-level view, no lettering in the foreground.\n\nCreate a horizontal colored pencil drawing in the style of \"Moonrise\" series, focusing on a melancholic gray Moscow street during an autumnal interseason. Employ muted grays, grayish-greens, and browns with delicate, fine hatching to capture fog and dampness. The composition should feature a narrow street scene under a cloudy sky. Include bare tree branches and distant city buildings. Depict a wet pavement reflecting the light, emphasizing a sense of quiet sadness. Add subtle details like water droplets on tiles, a creaking empty wardrobe, and elongated branch lines for an overall feeling of somber yet vibrant daily life. Utilize a cold bronze sheen along the sidewalk edges as a key accent.",
+      "generator": "minimax",
+      "direction": "",
+      "model": "MiniMax-H3-Image",
+      "seed": 63,
+      "status": "complete",
+      "prompt_id": "278dc3b4-13e5-4389-a58a-1d0827fa8dbf",
+      "image": "v01.png",
+      "review": "На рисунке изображена серая московская улица в пасмурную межсезонье. Вдалеке видны здания с окнами и голые ветки деревьев, а тротуар мокрый от дождя. Картина передает ощущение тишины, уюта и легкой меланхолии, как и требовалось автору."
+    },
+    {
+      "number": 2,
+      "prompt": "Wide horizontal colored-pencil illustration on fine off-white drawing paper. At sidewalk level, looking along a quiet old Moscow side street on a cold overcast day at the end of autumn, just before winter. On either side stand sober low-rise stucco apartment facades, faded grey with subtle sage green and beige details. Completely clear stone sidewalks and unobstructed wet asphalt lead into the distance. Slender leafless trees, a few dark damp leaves by the curb, shallow puddles, faint reflections, grey cloudy sky. A simple streetlamp and a single tiny distant figure in a grey coat underline the emptiness. Colored pencil grain, fine layered hatching, softly low-contrast graphite-grey, muted sage, sepia and pale blue. Modest, ordinary melancholy. Observed urban sketch, restrained atmosphere, unadorned setting.",
+      "generator": "minimax",
+      "direction": "",
+      "model": "MiniMax-H3-Image",
+      "seed": 112,
+      "status": "complete",
+      "prompt_id": "3befb3d7-b2ce-4057-9344-8180c0ad2852",
+      "image": "v02.png",
+      "review": "На картине изображена длинная серая улица в городе с одинаковыми зданиями по обеим сторонам. Тротуар мокрый от дождя, а деревья стоят голые, создавая ощущение уныния и меланхолии. Общая атмосфера соответствует заданию автора – пасмурный день и тихая повседневная сцена."
+    }
+  ],
+  "prompt": "Wide horizontal colored-pencil illustration on fine off-white drawing paper. At sidewalk level, looking along a quiet old Moscow side street on a cold overcast day at the end of autumn, just before winter. On either side stand sober low-rise stucco apartment facades, faded grey with subtle sage green and beige details. Completely clear stone sidewalks and unobstructed wet asphalt lead into the distance. Slender leafless trees, a few dark damp leaves by the curb, shallow puddles, faint reflections, grey cloudy sky. A simple streetlamp and a single tiny distant figure in a grey coat underline the emptiness. Colored pencil grain, fine layered hatching, softly low-contrast graphite-grey, muted sage, sepia and pale blue. Modest, ordinary melancholy. Observed urban sketch, restrained atmosphere, unadorned setting.",
+  "selected": 2
+}

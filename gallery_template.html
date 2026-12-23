@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <style>
+    :root { color-scheme: light; color: #242621; background: #f5f2ea; font: 1rem/1.6 system-ui, sans-serif; }
+    body { margin: 0; }
+    main { max-width: 1080px; margin: auto; padding: 3rem clamp(1rem, 5vw, 4rem); }
+    header { border-bottom: 1px solid #bbb7aa; padding-bottom: 1.5rem; margin-bottom: 2rem; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.15; font-weight: normal; }
+    h1 { font-size: clamp(2.4rem, 8vw, 5.2rem); margin: 0 0 0.6rem; }
+    h2 { font-size: 1.8rem; margin: 1rem 0 0.4rem; }
+    header p { max-width: 70ch; margin: 0; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr)); gap: 2.5rem 1.5rem; }
+    img { display: block; width: 100%; height: auto; border-radius: 0.25rem; }
+    a { color: #1d5b48; text-underline-offset: 0.16em; }
+    details { border-top: 1px solid #bbb7aa; padding-top: 0.6rem; margin-top: 0.7rem; }
+    summary { cursor: pointer; }
+    details p { white-space: pre-wrap; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>$title</h1>
+      <p>$style</p>
+    </header>
+    <div class="gallery">$cards</div>
+  </main>
+</body>
+</html>

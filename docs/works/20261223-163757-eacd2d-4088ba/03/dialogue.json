@@ -1,0 +1,61 @@
+{
+  "title": "Запах серы",
+  "brief": "Серия «Лунный воск». Стиль картины: Камерный портрет, резкий светотеневой рисунок и жёлто-оранжевый свет спички на фоне почти полной черноты.\nКартина «Запах серы». Формат: вертикаль.\nЗадание автора: Одна горящая спичка. Лицо человека в глубокой темноте смотрит прямо на спичку пустым застывшим взглядом (dead sight). Лицо жёлто-оранжевое, в цвете огня. Ощущение резкого запаха серы передаёт едва заметная струйка дыма от спички.",
+  "layout": "вертикаль",
+  "dialogue": [
+    {
+      "role": "Автор",
+      "text": "Серия «Лунный воск». Стиль картины: Камерный портрет, резкий светотеневой рисунок и жёлто-оранжевый свет спички на фоне почти полной черноты.\nКартина «Запах серы». Формат: вертикаль.\nЗадание автора: Одна горящая спичка. Лицо человека в глубокой темноте смотрит прямо на спичку пустым застывшим взглядом (dead sight). Лицо жёлто-оранжевое, в цвете огня. Ощущение резкого запаха серы передаёт едва заметная струйка дыма от спички."
+    },
+    {
+      "role": "Куратор",
+      "text": "Композиция: Лицо человека в глубокой тьме смотрит прямо на одну горящую спичку, резко контрастируя с фоном полной чёрности. Палитра — жёлто-оранжевый свет спички, почти исчезающий оттенок дыма в воздухе, подчёркнутый тонким сероватым бликом на губах и носу. Акцент — пустой, застывший взгляд с выражением молчаливой усталости, передающий ощущение резкого запаха серы через едва заметную струйку дыма.",
+      "model": "qwen3:4b-instruct",
+      "api": "ollama"
+    },
+    {
+      "role": "Художник",
+      "text": "A solitary figure’s face, intensely ochre and orange from a burning match flame, dominates the canvas in near-total darkness. The lighting is stark chiaroscuro, emphasizing the dead sight of the subject's gaze fixed directly on the flickering fire. A subtle wisp of grey smoke curls upwards, suggesting a sharp sulfurous scent – barely perceptible yet powerfully evocative. Vertical composition; deep shadow enveloping the entire scene except for the intense focal point of the match and its reflected light. The palette is limited to warm yellows, oranges, and cool grays, creating an atmosphere of quiet melancholy and unspoken fatigue. Focus on conveying both visual intensity and olfactory suggestion through meticulous detail and dramatic lighting contrast.",
+      "model": "gemma3:4b",
+      "api": "ollama"
+    },
+    {
+      "role": "Промпт для генератора",
+      "text": "Tight vertical chiaroscuro portrait in a pitch-black room. A single burning match is visible in the near foreground. An adult face in three-quarter view looks directly at that flame with a vacant, fixed, glassy stare. Both eyes are readable and angled toward the match, not toward the viewer. The flame alone lights the face in sulfur yellow and amber-orange, with a faint thin wisp of smoke curling above the match. Keep the rest of the picture black and the atmosphere still.\n\nA solitary figure’s face, intensely ochre and orange from a burning match flame, dominates the canvas in near-total darkness. The lighting is stark chiaroscuro, emphasizing the dead sight of the subject's gaze fixed directly on the flickering fire. A subtle wisp of grey smoke curls upwards, suggesting a sharp sulfurous scent – barely perceptible yet powerfully evocative. Vertical composition; deep shadow enveloping the entire scene except for the intense focal point of the match and its reflected light. The palette is limited to warm yellows, oranges, and cool grays, creating an atmosphere of quiet melancholy and unspoken fatigue. Focus on conveying both visual intensity and olfactory suggestion through meticulous detail and dramatic lighting contrast.",
+      "version": 1
+    },
+    {
+      "role": "Генератор",
+      "text": "MiniMax-H3-Image сохранил v01.png.",
+      "image": "v01.png"
+    },
+    {
+      "role": "Критик",
+      "text": "Картина создает гнетущую атмосферу с помощью контрастного освещения и выразительного лица человека. Спичка, как источник света, подчеркивает пустоту в глазах модели, усиливая ощущение тревоги и безысходности.  Небольшая струйка дыма лишь добавляет загадочности и намекает на негативный запах серы.",
+      "model": "gemma3:4b",
+      "api": "ollama",
+      "image": "v01.png",
+      "version": 1
+    },
+    {
+      "role": "Автор",
+      "text": "Выбираю версию 1 для серии."
+    }
+  ],
+  "versions": [
+    {
+      "number": 1,
+      "prompt": "Tight vertical chiaroscuro portrait in a pitch-black room. A single burning match is visible in the near foreground. An adult face in three-quarter view looks directly at that flame with a vacant, fixed, glassy stare. Both eyes are readable and angled toward the match, not toward the viewer. The flame alone lights the face in sulfur yellow and amber-orange, with a faint thin wisp of smoke curling above the match. Keep the rest of the picture black and the atmosphere still.\n\nA solitary figure’s face, intensely ochre and orange from a burning match flame, dominates the canvas in near-total darkness. The lighting is stark chiaroscuro, emphasizing the dead sight of the subject's gaze fixed directly on the flickering fire. A subtle wisp of grey smoke curls upwards, suggesting a sharp sulfurous scent – barely perceptible yet powerfully evocative. Vertical composition; deep shadow enveloping the entire scene except for the intense focal point of the match and its reflected light. The palette is limited to warm yellows, oranges, and cool grays, creating an atmosphere of quiet melancholy and unspoken fatigue. Focus on conveying both visual intensity and olfactory suggestion through meticulous detail and dramatic lighting contrast.",
+      "generator": "minimax",
+      "direction": "",
+      "model": "MiniMax-H3-Image",
+      "seed": 91,
+      "status": "complete",
+      "prompt_id": "4dab70ec-da80-49c6-b78a-bd6134d433ce",
+      "image": "v01.png",
+      "review": "Картина создает гнетущую атмосферу с помощью контрастного освещения и выразительного лица человека. Спичка, как источник света, подчеркивает пустоту в глазах модели, усиливая ощущение тревоги и безысходности.  Небольшая струйка дыма лишь добавляет загадочности и намекает на негативный запах серы."
+    }
+  ],
+  "prompt": "Tight vertical chiaroscuro portrait in a pitch-black room. A single burning match is visible in the near foreground. An adult face in three-quarter view looks directly at that flame with a vacant, fixed, glassy stare. Both eyes are readable and angled toward the match, not toward the viewer. The flame alone lights the face in sulfur yellow and amber-orange, with a faint thin wisp of smoke curling above the match. Keep the rest of the picture black and the atmosphere still.\n\nA solitary figure’s face, intensely ochre and orange from a burning match flame, dominates the canvas in near-total darkness. The lighting is stark chiaroscuro, emphasizing the dead sight of the subject's gaze fixed directly on the flickering fire. A subtle wisp of grey smoke curls upwards, suggesting a sharp sulfurous scent – barely perceptible yet powerfully evocative. Vertical composition; deep shadow enveloping the entire scene except for the intense focal point of the match and its reflected light. The palette is limited to warm yellows, oranges, and cool grays, creating an atmosphere of quiet melancholy and unspoken fatigue. Focus on conveying both visual intensity and olfactory suggestion through meticulous detail and dramatic lighting contrast.",
+  "selected": 1
+}
